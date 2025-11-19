@@ -1,0 +1,22 @@
+# schema.png Keywords
+
+1. PDF schema
+2. report layout
+3. document design
+4. page structure
+5. information architecture
+6. PDF structure
+7. visual layout
+8. design specification
+9. TradingBuddy schema
+10. report format
+11. document template
+12. page mockup
+13. layout diagram
+14. PDF documentation
+15. design reference
+16. report organization
+17. schematic diagram
+18. futures report
+19. document structure
+20. layout blueprint
